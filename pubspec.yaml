@@ -1,0 +1,28 @@
+name: gongji_quiz
+description: 公共基础知识刷题 App（离线题库 · 连续两轮掌握算法）
+publish_to: 'none'
+version: 1.4.0+8
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.3.2
+  cupertino_icons: ^1.0.8
+  github_release_apk_updater:
+    path: third_party/github_release_apk_updater
+  dio: ^5.11.1
+  package_info_plus: ^8.3.1
+  path_provider: ^2.1.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/questions.json

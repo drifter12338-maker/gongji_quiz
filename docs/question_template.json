@@ -1,0 +1,68 @@
+{
+  "version": "1.0.0",
+  "source": "《公共基础知识学霸笔记（推荐）》",
+  "description": "批量生成模板：复制 questions 中的对象，按章节扩充。",
+  "generatedAt": "2026-12-04",
+  "chapters": [
+    "法理学",
+    "宪法"
+  ],
+  "questionCount": 3,
+  "questions": [
+    {
+      "id": "fali_example_001",
+      "chapter": "法理学",
+      "knowledgePoint": "宪法解释权",
+      "type": "single",
+      "stem": "我国有权解释宪法的是？",
+      "options": [
+        "全国人民代表大会",
+        "全国人民代表大会常务委员会",
+        "国务院",
+        "最高人民法院"
+      ],
+      "answer": "全国人民代表大会常务委员会",
+      "explanation": "依据：宪法第18条，解释宪法的是全国人大常委会。易错点：制宪主体是人民，制宪机关是第一届全国人大第一次全体会议，修改宪法的是全国人大，解释宪法的是全国人大常委会。",
+      "source": "《公共基础知识学霸笔记》法理学 第2页 · 第18条 宪法解释权",
+      "sourcePage": 2,
+      "frequency": "high",
+      "baseWeight": 3
+    },
+    {
+      "id": "xianfa_example_002",
+      "chapter": "宪法",
+      "knowledgePoint": "宪法修改程序",
+      "type": "single",
+      "stem": "宪法修正案由全国人民代表大会以全体代表的多少通过？",
+      "options": [
+        "过半数",
+        "三分之二以上多数",
+        "四分之三以上多数",
+        "全体一致"
+      ],
+      "answer": "三分之二以上多数",
+      "explanation": "依据：宪法第25条，宪法修正案由全国人大以全体代表的三分之二以上的多数通过。易错点：是“全体代表”的三分之二，不是“出席代表”的三分之二。",
+      "source": "《公共基础知识学霸笔记》宪法 第7页 · 第25条 宪法修改",
+      "sourcePage": 7,
+      "frequency": "high",
+      "baseWeight": 3
+    },
+    {
+      "id": "xianfa_example_003",
+      "chapter": "宪法",
+      "knowledgePoint": "中央军委主席任期",
+      "type": "judge",
+      "stem": "中央军事委员会主席连续任职不得超过两届。",
+      "options": [
+        "正确",
+        "错误"
+      ],
+      "answer": "错误",
+      "explanation": "依据：宪法第186条，中央军事委员会每届任期5年，但宪法没有规定中央军委主席任职不得超过两届。易错点：国家主席、委员长、总理等有连任限制，军委主席没有。",
+      "source": "《公共基础知识学霸笔记》宪法 第13页 · 第186条 中央军委任期",
+      "sourcePage": 13,
+      "frequency": "low",
+      "baseWeight": 1
+    }
+  ]
+}

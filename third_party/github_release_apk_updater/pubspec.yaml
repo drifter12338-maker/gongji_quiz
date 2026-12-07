@@ -1,0 +1,24 @@
+name: github_release_apk_updater
+description: "A Flutter plugin to check, download and install APKs from GitHub releases."
+version: 1.0.12
+homepage: https://github.com/dozmaz/github_release_apk_updater
+repository: https://github.com/dozmaz/github_release_apk_updater
+
+environment:
+  sdk: '>=3.5.0 <4.0.0'
+  flutter: '>=3.22.0'
+
+dependencies:
+  dio: ^5.11.1
+  flutter:
+    sdk: flutter
+  package_info_plus: ^8.3.1
+  path_provider: ^2.1.5
+  plugin_platform_interface: ^2.1.8
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: blog.guidocutipa.github_release_apk_updater
+        pluginClass: GithubReleaseApkUpdaterPlugin
