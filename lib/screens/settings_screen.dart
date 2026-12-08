@@ -170,7 +170,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                 _infoRow('题目总数', '${widget.repository.questions.length} 题'),
                 _infoRow('覆盖章节', '${widget.repository.chapters.length} 个'),
                 _infoRow('题库来源', '公共基础知识学霸笔记（PDF）'),
-                _infoRow('应用版本', '1.4.0'),
+                _infoRow('应用版本', '1.4.1'),
               ],
             ),
           ),

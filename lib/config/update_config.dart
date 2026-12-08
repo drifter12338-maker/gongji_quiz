@@ -11,7 +11,7 @@ class UpdateConfig {
   /// GitHub 用户名或组织名，例如 "zhangsan"。
   static const String owner = String.fromEnvironment(
     'GITHUB_OWNER',
-    defaultValue: 'YOUR_GITHUB_NAME',
+    defaultValue: 'drifter12338-maker',                   //把这个地方改为自己git的位置，就能实现应用更新
   );
 
   /// GitHub 仓库名，例如 "gongji_quiz"。

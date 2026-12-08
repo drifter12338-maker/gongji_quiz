@@ -1,7 +1,7 @@
 name: gongji_quiz
 description: 公共基础知识刷题 App（离线题库 · 连续两轮掌握算法）
 publish_to: 'none'
-version: 1.4.0+8
+version: 1.4.1+9
 
 environment:
   sdk: '>=3.3.0 <4.0.0'
